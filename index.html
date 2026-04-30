@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lifentory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Life inventory and household command center</p>
+        <h1>Lifentory keeps your home, supplies, routines, and reminders in one place.</h1>
+        <p class="hero-text">
+          Track everything from pantry items and prescriptions to bedding, pet supplies,
+          vehicle service, chores, appointments, and daily to-dos.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-action" id="resetDataButton">Reset sample data</button>
+          <button class="ghost-action" id="focusExpiringButton">See expiring soon</button>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-panel-card">
+          <span class="panel-label">Household snapshot</span>
+          <div class="stats-grid" id="statsGrid"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-toolbar">
+        <div>
+          <p class="section-label">Inventory explorer</p>
+          <h2>What do you have, and what needs attention?</h2>
+        </div>
+        <div class="toolbar-controls">
+          <label class="search-field">
+            <span class="visually-hidden">Search inventory</span>
+            <input id="searchInput" type="search" placeholder="Search eggs, detergent, duvet, vitamins...">
+          </label>
+          <div class="filter-pills" id="filterPills"></div>
+        </div>
+      </section>
+
+      <section class="inventory-layout">
+        <div class="inventory-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-label">Inventory</p>
+              <h3>Household items</h3>
+            </div>
+            <span class="panel-count" id="inventoryCount"></span>
+          </div>
+          <div class="inventory-list" id="inventoryList"></div>
+        </div>
+
+        <aside class="side-stack">
+          <div class="detail-card">
+            <div class="panel-heading compact">
+              <div>
+                <p class="section-label">Needs attention</p>
+                <h3>Expiring or low stock</h3>
+              </div>
+            </div>
+            <div class="attention-list" id="attentionList"></div>
+          </div>
+
+          <div class="detail-card">
+            <div class="panel-heading compact">
+              <div>
+                <p class="section-label">Quick add</p>
+                <h3>Capture a to-do</h3>
+              </div>
+            </div>
+            <form id="todoForm" class="todo-form">
+              <input id="todoInput" type="text" placeholder="Add a task like schedule dentist cleaning">
+              <button type="submit">Add task</button>
+            </form>
+          </div>
+        </aside>
+      </section>
+
+      <section class="insight-grid">
+        <article class="detail-card">
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">Maintenance</p>
+              <h3>Recurring care</h3>
+            </div>
+          </div>
+          <div class="maintenance-list" id="maintenanceList"></div>
+        </article>
+
+        <article class="detail-card">
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">Calendar</p>
+              <h3>Upcoming schedule</h3>
+            </div>
+          </div>
+          <div class="calendar-list" id="calendarList"></div>
+        </article>
+
+        <article class="detail-card">
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">Reminders</p>
+              <h3>What is coming up?</h3>
+            </div>
+          </div>
+          <div class="reminder-list" id="reminderList"></div>
+        </article>
+
+        <article class="detail-card">
+          <div class="panel-heading compact">
+            <div>
+              <p class="section-label">To-do</p>
+              <h3>Current tasks</h3>
+            </div>
+          </div>
+          <div class="todo-list" id="todoList"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <template id="emptyStateTemplate">
+    <div class="empty-state">
+      <p>No items match this view yet.</p>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
