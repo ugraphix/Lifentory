@@ -10,7 +10,7 @@ It brings together:
 
 ## Preview
 
-![Lifentory dashboard preview](./assets/lifentory-dashboard.png)
+![Lifentory dashboard preview](./assets/lifentory-provided-preview.png)
 
 ## Product direction
 
